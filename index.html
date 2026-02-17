@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Ahmed Nabil | Expert Medical Care</title>
+    <meta name="description"
+        content="Dr. Ahmed Nabil – Expert Medical Care You Can Trust. Compassionate and evidence-based healthcare solutions.">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f9fbff;
+            color: #333;
+            scroll-behavior: smooth
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto
+        }
+
+        section {
+            padding: 80px 0
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 50px;
+            color: #0a3d62;
+            font-size: 32px
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border-radius: 30px;
+            border: none;
+            cursor: pointer;
+            font-weight: 500;
+            transition: .3s
+        }
+
+        .btn-primary {
+            background: #2e86de;
+            color: #fff
+        }
+
+        .btn-primary:hover {
+            background: #1b4f72
+        }
+
+        .btn-light {
+            background: #eaf2ff;
+            color: #2e86de
+        }
+
+        .btn-light:hover {
+            background: #d4e6ff
+        }
+
+        /* Hero */
+        
+        .hero {
+            background: linear-gradient(135deg, #eaf3ff, #f9fbff);
+            padding: 100px 0;
+        }
+
+        .hero-wrapper {
+            background: #ffffff;
+            border-radius: 25px;
+            padding: 70px 60px;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+            flex-wrap: wrap;
+            transition: 0.4s ease;
+        }
+
+        .hero-wrapper:hover {
+            transform: translateY(-5px);
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: #eaf2ff;
+            color: #2e86de;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 14px;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        .hero-text h1 {
+            font-size: 44px;
+            color: #0a3d62;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-text h1 span {
+            color: #2e86de;
+        }
+
+        .hero-text p {
+            font-size: 17px;
+            color: #555;
+            margin-bottom: 30px;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .hero-image {
+            flex: 1;
+            text-align: center;
+            min-width: 300px;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 420px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(46, 134, 222, 0.15);
+        }
+
+        /* Responsive */
+
+        @media (max-width: 992px) {
+            .hero-wrapper {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 50px 30px;
+            }
+
+            .hero-text h1 {
+                font-size: 32px;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+        }
+
+        /* About Section */
+        .about {
+            background: #f1f7ff;
+            padding: 80px 0;
+        }
+
+        .about-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .about img {
+            flex: 1;
+            border-radius: 15px;
+            max-width: 100%;
+            /* تمنع الصورة من الخروج عن العرض */
+            height: auto;
+            /* تحافظ على نسبة العرض/الارتفاع */
+            object-fit: cover;
+            /* تقطع أي أجزاء زائدة بدون تشويه */
+            min-width: 300px;
+            /* تمنع الصورة من الصغر الشديد */
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+            /* لضمان النصوص لا تقل عن عرض معين */
+        }
+
+        .about-text h2 {
+            font-size: 32px;
+            color: #0a3d62;
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .icon-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .icon-box {
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+        }
+
+        .icon-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .icon-box i {
+            font-size: 28px;
+            color: #2e86de;
+            margin-bottom: 10px;
+        }
+
+        /* Responsive */
+        @media(max-width: 1024px) {
+            .about-content {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .about-text h2 {
+                text-align: center;
+            }
+        }
+
+        @media(max-width: 768px) {
+            .about-text p {
+                font-size: 16px;
+            }
+
+            .icon-box {
+                padding: 15px;
+            }
+        }
+
+        /* Services */
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px
+        }
+
+        .card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            transition: .3s
+        }
+
+        .card:hover {
+            transform: translateY(-5px)
+        }
+
+        .card i {
+            font-size: 30px;
+            color: #2e86de;
+            margin-bottom: 15px
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #0a3d62
+        }
+
+        /* Why */
+        .why {
+            background: #f1f7ff
+        }
+
+        /* Testimonials */
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px
+        }
+
+        .testimonial {
+            background: #fff;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05)
+        }
+
+        .testimonial img {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            margin-bottom: 10px
+        }
+
+        .stars i {
+            color: #f1c40f
+        }
+
+        /* Appointment */
+        .appointment {
+            background: #f1f7ff
+        }
+
+        form {
+            max-width: 600px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05)
+        }
+
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            font-family: inherit
+        }
+
+        form textarea {
+            resize: none;
+            height: 100px
+        }
+
+        /* Clinic */
+        .clinic-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px
+        }
+
+        .map iframe {
+            width: 100%;
+            height: 300px;
+            border-radius: 15px;
+            border: none
+        }
+
+        /* Blog */
+        .blog {
+            background: #f1f7ff
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px
+        }
+
+        .blog-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 15px 15px 0 0
+        }
+
+        .blog-card {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05)
+        }
+
+        .blog-card .content {
+            padding: 20px
+        }
+
+        /* Footer */
+        footer {
+            background: #0a3d62;
+            color: #fff;
+            text-align: center;
+            padding: 40px 20px
+        }
+
+        footer .social {
+            margin: 15px 0
+        }
+
+        footer .social i {
+            margin: 0 10px;
+            cursor: pointer
+        }
+
+        footer .social i:hover {
+            color: #2e86de
+        }
+
+        /* WhatsApp */
+        .whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            color: #fff;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            z-index: 100
+        }
+
+        /* Animations */
+        .fade {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: 1s
+        }
+
+        .fade.show {
+            opacity: 1;
+            transform: translateY(0)
+        }
+
+        @media(max-width:768px) {
+            .hero h1 {
+                font-size: 28px
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="hero">
+        <div class="container hero-wrapper">
+
+            <div class="hero-text">
+                <span class="hero-badge">Board Certified Internal Medicine</span>
+                <h1>Your Health Is <span>Our Priority</span></h1>
+                <p>
+                    Dr. Ahmed Nabil provides compassionate, evidence-based medical care
+                    tailored to every patient. Experience modern healthcare with a human touch.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#appointment" class="btn btn-primary">Book Appointment</a>
+                    <a href="#clinic" class="btn btn-outline">Contact Clinic</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80"
+                    alt="Dr. Ahmed Nabil">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about fade">
+        <div class="container about-content">
+            <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c" alt="Clinic">
+            <div class="about-text">
+                <h2>About Dr. Ahmed Nabil</h2>
+                <p>Dr. Ahmed Nabil is a board-certified Internal Medicine specialist with over 10 years of clinical
+                    experience. He is dedicated to delivering patient-centered care using evidence-based medical
+                    practices and modern diagnostic tools.</p>
+                <div class="icon-grid">
+                    <div class="icon-box"><i class="fa fa-briefcase-medical"></i>
+                        <p>10+ Years Experience</p>
+                    </div>
+                    <div class="icon-box"><i class="fa fa-certificate"></i>
+                        <p>Certifications</p>
+                    </div>
+                    <div class="icon-box"><i class="fa fa-heart"></i>
+                        <p>Patient Care</p>
+                    </div>
+                    <div class="icon-box"><i class="fa fa-stethoscope"></i>
+                        <p>Modern Equipment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="fade">
+        <div class="container">
+            <h2>Services</h2>
+            <div class="service-grid">
+                <div class="card"><i class="fa fa-user-md"></i>
+                    <h3>General Consultation</h3>
+                    <p>Comprehensive medical evaluations and personalized care plans.</p>
+                </div>
+                <div class="card"><i class="fa fa-heartbeat"></i>
+                    <h3>Chronic Disease Management</h3>
+                    <p>Expert management of diabetes, hypertension, and more.</p>
+                </div>
+                <div class="card"><i class="fa fa-notes-medical"></i>
+                    <h3>Preventive Checkups</h3>
+                    <p>Early detection and health maintenance programs.</p>
+                </div>
+                <div class="card"><i class="fa fa-video"></i>
+                    <h3>Online Consultation</h3>
+                    <p>Virtual medical consultations for convenience and safety.</p>
+                </div>
+                <div class="card"><i class="fa fa-file-medical"></i>
+                    <h3>Follow-up Plans</h3>
+                    <p>Continuous monitoring and tailored treatment adjustments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose -->
+    <section class="why fade">
+        <div class="container">
+            <h2>Why Choose Dr. Ahmed Nabil</h2>
+            <div class="service-grid">
+                <div class="card"><i class="fa fa-user-check"></i>
+                    <h3>Patient-Centered Care</h3>
+                </div>
+                <div class="card"><i class="fa fa-microscope"></i>
+                    <h3>Modern Diagnostics</h3>
+                </div>
+                <div class="card"><i class="fa fa-notes-medical"></i>
+                    <h3>Personalized Treatment</h3>
+                </div>
+                <div class="card"><i class="fa fa-clinic-medical"></i>
+                    <h3>Comfortable Environment</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="fade">
+        <div class="container">
+            <h2>Testimonials</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg">
+                    <p>Outstanding care and professionalism!</p>
+                    <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                            class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                </div>
+                <div class="testimonial">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg">
+                    <p>Very compassionate and knowledgeable doctor.</p>
+                    <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                            class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment -->
+    <section id="appointment" class="appointment fade">
+        <div class="container">
+            <h2>Book Appointment</h2>
+            <form>
+                <input type="text" placeholder="Full Name" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <input type="email" placeholder="Email" required>
+                <input type="date" required>
+                <textarea placeholder="Message"></textarea>
+                <button class="btn btn-primary" type="submit">Confirm Appointment</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Clinic Info -->
+    <section id="clinic" class="fade">
+        <div class="container">
+            <h2>Clinic Information</h2>
+            <div class="clinic-grid">
+                <div class="card">
+                    <i class="fa fa-map-marker-alt"></i>
+                    <p>123 Medical Street, City, Country</p>
+                    <p>Sun - Thu: 9AM - 6PM</p>
+                    <p>Phone: +123456789</p>
+                </div>
+                <div class="map">
+                    <iframe src="https://maps.google.com/maps?q=cairo&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog -->
+    <section class="blog fade">
+        <div class="container">
+            <h2>Health Articles</h2>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528">
+                    <div class="content">
+                        <h3>Healthy Heart Tips</h3>
+                        <p>Simple daily habits to protect your heart health.</p>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5">
+                    <div class="content">
+                        <h3>Understanding Diabetes</h3>
+                        <p>Early symptoms and effective management strategies.</p>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=80"
+                        alt="Annual Medical Checkup">
+                    <div class="content">
+                        <h3>Annual Checkups</h3>
+                        <p>Why regular health screening is essential for early detection and long-term wellness.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© Dr. Ahmed Nabil – All Rights Reserved</p>
+        <div class="social">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-linkedin"></i>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/123456789" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+
+    <script>
+        const faders = document.querySelectorAll('.fade');
+        const appearOptions = { threshold: 0.2 };
+        const appearOnScroll = new IntersectionObserver(function (entries, appearOnScroll) {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add('show');
+                appearOnScroll.unobserve(entry.target);
+            });
+        }, appearOptions);
+        faders.forEach(fader => { appearOnScroll.observe(fader); });
+    </script>
+
+</body>
+
+</html>
